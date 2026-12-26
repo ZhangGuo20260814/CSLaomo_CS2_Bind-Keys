@@ -8,7 +8,7 @@ Windows 桌面工具，用于把按键、CFG 指令和中文说明安全写入�
 
 也可以直接运行仓库根目录的 [Counter-Strike 2一键绑键工具·CS老墨制作.exe](<Counter-Strike 2一键绑键工具·CS老墨制作.exe>)。
 
-![软件主界面](docs/指令预设_预览.png)
+![软件主界面](docs/主界面截图.png)
 
 > 本仓库只包含干净的程序文件；不含个人 CFG、使用记录和本机备份。`settings.ini` 的 CFG 路径为空，首次使用请选择本机 CFG 文件。
 
