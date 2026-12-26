@@ -1,0 +1,406 @@
+﻿分类,子分类,指令,中文说明,使用条件,风险等级,建议预设,来源
+购买类,手枪,buy secondary0,购买手枪第1个菜单槽位，具体武器随阵营和版本变化,购买阶段,常规,是,CS2购买菜单
+购买类,手枪,buy secondary1,购买手枪第2个菜单槽位，具体武器随阵营和版本变化,购买阶段,常规,是,CS2购买菜单
+购买类,手枪,buy secondary2,购买手枪第3个菜单槽位，具体武器随阵营和版本变化,购买阶段,常规,是,CS2购买菜单
+购买类,手枪,buy secondary3,购买手枪第4个菜单槽位，具体武器随阵营和版本变化,购买阶段,常规,是,CS2购买菜单
+购买类,手枪,buy secondary4,购买手枪第5个菜单槽位，具体武器随阵营和版本变化,购买阶段,常规,是,CS2购买菜单
+购买类,中级武器,buy midtier0,购买中级武器第1个菜单槽位，具体武器随阵营和版本变化,购买阶段,常规,是,CS2购买菜单
+购买类,中级武器,buy midtier1,购买中级武器第2个菜单槽位，具体武器随阵营和版本变化,购买阶段,常规,是,CS2购买菜单
+购买类,中级武器,buy midtier2,购买中级武器第3个菜单槽位，具体武器随阵营和版本变化,购买阶段,常规,是,CS2购买菜单
+购买类,中级武器,buy midtier3,购买中级武器第4个菜单槽位，具体武器随阵营和版本变化,购买阶段,常规,是,CS2购买菜单
+购买类,中级武器,buy midtier4,购买中级武器第5个菜单槽位，具体武器随阵营和版本变化,购买阶段,常规,是,CS2购买菜单
+购买类,步枪,buy rifle0,购买步枪第1个菜单槽位，具体武器随阵营和版本变化,购买阶段,常规,是,CS2购买菜单
+购买类,步枪,buy rifle1,购买步枪第2个菜单槽位，具体武器随阵营和版本变化,购买阶段,常规,是,CS2购买菜单
+购买类,步枪,buy rifle2,购买步枪第3个菜单槽位，具体武器随阵营和版本变化,购买阶段,常规,是,CS2购买菜单
+购买类,步枪,buy rifle3,购买步枪第4个菜单槽位，具体武器随阵营和版本变化,购买阶段,常规,是,CS2购买菜单
+购买类,步枪,buy rifle4,购买步枪第5个菜单槽位，具体武器随阵营和版本变化,购买阶段,常规,是,CS2购买菜单
+购买类,装备,buy vest,购买防弹衣,购买阶段,常规,是,CS2购买菜单
+购买类,装备,buy vesthelm,购买防弹衣和头盔,购买阶段,常规,是,CS2购买菜单
+购买类,装备,buy defuser,购买拆弹器,购买阶段,常规,是,CS2购买菜单
+购买类,装备,buy taser,购买电击枪,购买阶段,常规,是,CS2购买菜单
+购买类,投掷物,buy hegrenade,购买高爆手雷,购买阶段,常规,是,CS2购买菜单
+购买类,投掷物,buy flashbang,购买闪光弹,购买阶段,常规,是,CS2购买菜单
+购买类,投掷物,buy smokegrenade,购买烟雾弹,购买阶段,常规,是,CS2购买菜单
+购买类,投掷物,buy molotov,购买燃烧瓶,购买阶段,常规,是,CS2购买菜单
+购买类,投掷物,buy incgrenade,购买燃烧弹,购买阶段,常规,是,CS2购买菜单
+购买类,投掷物,buy decoy,购买诱饵弹,购买阶段,常规,是,CS2购买菜单
+操作类,动作,drop,丢弃当前武器,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,动作,use,执行使用、拆包或交互动作,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,按住动作,+jump,跳跃,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,按住动作,+duck,按住下蹲,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,按住动作,+use,按住使用或拆包,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,按住动作,+attack,开火,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,按住动作,+attack2,使用武器次要功能或开镜,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,按住动作,+reload,换弹,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,按住动作,+speed,按住静步,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,按住动作,+showscores,按住查看计分板,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,按住动作,+voicerecord,按住队内语音,任意时刻,常规,是,CS2常用绑定（人工复核）
+Demo类,HLAE,mirv_input camera,切换 HLAE 摄像机模式,安装 HLAE 后使用,工具专用,是,HLAE常用配置
+Demo类,HLAE,mirv_streams record screen enabled 1,开启 HLAE 屏幕录制,安装 HLAE 后使用,工具专用,是,HLAE常用配置
+Demo类,HLAE,mirv_streams record fps 1500,设置 HLAE 录制帧率为 1500,安装 HLAE 后使用,工具专用,是,HLAE常用配置
+Demo类,HLAE,mirv_streams record name E:/clips,设置 HLAE 录制目录，需替换路径,安装 HLAE 后使用,工具专用,否,HLAE常用配置
+操作类,聊天框输入,say .drop,发刀,对局开始后,常规,是,开发者设置
+Demo类,播放,demo_gototick -640 relative,倒退10秒,,常规,是,开发者设置
+Demo类,播放,demo_gototick 640 relative,前进10秒,,常规,是,开发者设置
+购买类,自动购买,cl_rebuy,按上一回合的购买记录快速重购,购买阶段,常规,是,CS2游戏内cvarlist+ConsoleHub
+购买类,退款,sellbackall,退还当前仍可退款的全部装备,购买阶段,常规,是,CS2游戏内cvarlist+ConsoleHub
+操作类,武器切换,slot1,切换到主武器,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,武器切换,slot2,切换到手枪,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,武器切换,slot3,切换到近战武器,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,武器切换,slot4,切换到投掷物,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,武器切换,slot5,切换到C4 炸药,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,武器切换,slot6,切换到高爆手雷,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,武器切换,slot7,切换到闪光弹,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,武器切换,slot8,切换到烟雾弹,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,武器切换,slot9,切换到燃烧类投掷物,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,武器切换,slot10,切换到燃烧瓶或燃烧弹,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,武器切换,slot11,切换到电击枪,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,武器切换,slot12,切换到其他装备槽,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,武器切换,slot13,切换到其他装备槽,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,动作,lastinv,切换到上一把武器,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,动作,switchhands,切换左右手持枪,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,动作,toggleradarscale,切换雷达缩放档位,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,动作,player_ping,在准星所指位置发送地图标记,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,动作,buymenu,打开或关闭购买菜单,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,动作,toggleconsole,打开或关闭控制台,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,按住动作,+lookatweapon,按住检视武器,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,按住动作,+cl_show_team_equipment,按住显示队友装备,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,按住动作,+quickbuyradial,打开快捷购买轮盘,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,按住动作,+quickgrenaderadial,打开投掷物快捷轮盘,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,按住动作,+quickinv,打开快捷物品栏,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,按住动作,+radialradio,打开战术无线电轮盘,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,按住动作,+radialradio2,打开第二组无线电轮盘,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,按住动作,+radialradio3,打开第三组无线电轮盘,任意时刻,常规,是,CS2常用绑定（人工复核）
+操作类,按住动作,+spray_menu,打开喷漆菜单,任意时刻,常规,是,CS2常用绑定（人工复核）
+跑图类,移动与坐标,sv_cheats 1,开启本地或私人服务器作弊权限,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,移动与坐标,noclip,开启或关闭穿墙飞行,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,移动与坐标,sv_noclipspeed 200,设置较慢的穿墙飞行速度,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,移动与坐标,sv_noclipspeed 1200,恢复默认穿墙飞行速度,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,移动与坐标,sv_noclipspeed 3000,设置高速穿墙飞行,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,移动与坐标,getpos,输出当前坐标和视角角度,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,移动与坐标,getpos_exact,输出精确坐标和视角角度,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,移动与坐标,getposcopy,将坐标和角度复制到剪贴板,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_add,随机添加一名 Bot,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_add_ct,添加一名 CT Bot,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_add_t,添加一名 T Bot,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_kick,踢出所有 Bot,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_kill,处死所有 Bot,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_place,在玩家位置放置 Bot,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_stop 1,冻结 Bot 行动,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_stop 0,恢复 Bot 行动,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_crouch 1,让 Bot 下蹲行走,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_crouch 0,取消 Bot 下蹲,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_dont_shoot 1,禁止 Bot 开火,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_dont_shoot 0,允许 Bot 开火,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_freeze 1,冻结所有 Bot,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_freeze 0,解除 Bot 冻结,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_zombie 1,让 Bot 不移动且不开火,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_zombie 0,恢复 Bot 正常行为,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_mimic 1,让 Bot 模仿玩家操作,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_mimic 0,关闭 Bot 模仿,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_difficulty 0,设置 Bot 简单难度,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_difficulty 1,设置 Bot 普通难度,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_difficulty 2,设置 Bot 困难难度,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_difficulty 3,设置 Bot 专家难度,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_quota 0,移除并禁止自动补齐 Bot,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_quota 5,将 Bot 数量上限设为 5,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_quota 10,将 Bot 数量上限设为 10,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_quota_mode normal,按人数规则补充 Bot,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_quota_mode fill,始终保持指定 Bot 数量,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_chatter off,关闭 Bot 语音,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_knives_only,让 Bot 只能使用刀,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_pistols_only,让 Bot 只能使用手枪,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_snipers_only,让 Bot 只能使用狙击枪,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_all_weapons,允许 Bot 使用全部武器,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_allow_grenades 1,允许 Bot 使用投掷物,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_allow_grenades 0,禁止 Bot 使用投掷物,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_ignore_enemies 1,让 Bot 忽略敌人,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,Bot,bot_ignore_enemies 0,恢复 Bot 索敌,仅本地/练习服,本地练习,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,回合控制,mp_restartgame 1,1 秒后重新开始当前对局,仅本地或自建服务器,本地/自建服务器,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,回合控制,mp_warmup_end,立即结束热身,仅本地或自建服务器,本地/自建服务器,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,回合控制,mp_warmuptime 9999,延长热身时间,仅本地或自建服务器,本地/自建服务器,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,回合控制,mp_freezetime 0,关闭回合开始冻结时间,仅本地或自建服务器,本地/自建服务器,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,回合控制,mp_roundtime 60,将回合时间设为 60 分钟,仅本地或自建服务器,本地/自建服务器,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,回合控制,mp_roundtime_defuse 60,将拆弹地图回合时间设为 60 分钟,仅本地或自建服务器,本地/自建服务器,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,回合控制,mp_roundtime_hostage 60,将人质地图回合时间设为 60 分钟,仅本地或自建服务器,本地/自建服务器,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,回合控制,mp_timelimit 0,关闭整场比赛时间限制,仅本地或自建服务器,本地/自建服务器,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,回合控制,mp_halftime 0,关闭半场休息,仅本地或自建服务器,本地/自建服务器,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,回合控制,mp_solid_teammates 0,允许穿过队友,仅本地或自建服务器,本地/自建服务器,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,回合控制,mp_teammates_are_enemies 1,将队友设为敌人,仅本地或自建服务器,本地/自建服务器,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,回合控制,mp_randomspawn 1,启用随机出生点,仅本地或自建服务器,本地/自建服务器,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,回合控制,mp_respawn_on_death_ct 1,CT 死亡后自动复活,仅本地或自建服务器,本地/自建服务器,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,回合控制,mp_respawn_on_death_t 1,T 死亡后自动复活,仅本地或自建服务器,本地/自建服务器,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,回合控制,mp_respawn_immunitytime 1,设置复活保护时间,仅本地或自建服务器,本地/自建服务器,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,投掷物练习,sv_grenade_trajectory_prac_pipreview 1,显示投掷物轨迹画中画预览,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,投掷物练习,sv_grenade_trajectory_prac_pipreview 0,关闭投掷物轨迹画中画预览,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,投掷物练习,sv_grenade_trajectory_prac_trailtime 8,设置投掷物轨迹显示 8 秒,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,投掷物练习,sv_grenade_trajectory_prac_trailtime 20,设置投掷物轨迹显示 20 秒,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,投掷物练习,sv_showimpacts 1,显示子弹命中点,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,投掷物练习,sv_showimpacts 0,关闭子弹命中点,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,投掷物练习,sv_showimpacts_time 10,设置命中点显示 10 秒,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,投掷物练习,sv_showimpacts_penetration 1,显示子弹穿透数据,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,投掷物练习,sv_showbullethits 1,显示子弹命中信息,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,投掷物练习,sv_rethrow_last_grenade,重新投掷上一颗投掷物,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,移动练习,sv_enablebunnyhopping 1,允许连跳获得额外加速,仅本地/自建服务器,中风险,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,移动练习,sv_enablebunnyhopping 0,关闭连跳额外加速,仅本地/自建服务器,中风险,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,移动练习,sv_autobunnyhopping 1,开启自动连跳,仅本地/自建服务器,中风险,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,移动练习,sv_autobunnyhopping 0,关闭自动连跳,仅本地/自建服务器,中风险,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,移动练习,sv_airaccelerate 100,提高空中加速,仅本地/自建服务器,中风险,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,移动练习,sv_airaccelerate 12,恢复默认空中加速,仅本地/自建服务器,中风险,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,移动练习,sv_gravity 200,设置低重力,仅本地/自建服务器,中风险,是,CS2游戏内cvarlist+ConsoleHub
+跑图类,移动练习,sv_gravity 800,恢复默认重力,仅本地/自建服务器,中风险,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,mp_startmoney 16000,设置开局金钱为 16000,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,mp_maxmoney 99999,设置金钱上限为 99999,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,mp_buytime 9999,设置超长购买时间,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,mp_buy_anywhere 1,允许在任意位置购买,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,mp_buy_during_immunity 1,允许在出生保护期间购买,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,mp_free_armor 2,每回合免费获得全甲,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,mp_max_armor 2,允许购买头盔,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,mp_plant_c4_anywhere 1,允许在任意位置安装 C4,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,mp_ignore_round_win_conditions 1,阻止回合因目标完成而结束,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,mp_damage_headshot_only 1,只允许爆头造成伤害,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,mp_damage_headshot_only 0,关闭爆头限定模式,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,mp_friendlyfire 0,关闭友军伤害,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,mp_friendlyfire 1,开启友军伤害,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,sv_falldamage_scale 0,关闭坠落伤害,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,sv_regeneration_force_on 1,强制开启自动回血,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,sv_infinite_ammo 0,关闭无限弹药,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,sv_infinite_ammo 1,开启无限备用弹药,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,sv_infinite_ammo 2,开启无需换弹的无限弹药,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,weapon_accuracy_nospread 1,关闭武器散布,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,weapon_accuracy_nospread 0,恢复默认武器散布,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,ammo_grenade_limit_total 5,将投掷物携带上限设为 5,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,mp_weapons_allow_zeus 5,放宽电击枪使用限制,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,host_timescale 0.25,设置四分之一游戏速度,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,host_timescale 0.5,设置半速游戏速度,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,host_timescale 1,恢复正常游戏速度,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,host_timescale 2,设置二倍游戏速度,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,host_timescale 5,设置五倍游戏速度,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,host_timescale_inc,游戏速度提高一档,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,规则修改,host_timescale_dec,游戏速度降低一档,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,玩家状态,god 1,开启无敌模式,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,玩家状态,god 0,关闭无敌模式,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,玩家状态,buddha 1,开启受伤但不死模式,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,玩家状态,buddha 0,关闭受伤不死模式,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,玩家状态,notarget,让敌人不再主动攻击玩家,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,玩家状态,respawn_player,让死亡玩家立即复活,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,玩家状态,givecurrentammo,补满当前武器弹药,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,玩家状态,healme 100,恢复 100 点生命,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,玩家状态,hurtme 10,对自己造成 10 点伤害,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,生成物品,give weapon_ak47,生成一把AK-47,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,生成物品,give weapon_m4a1,生成一把M4A4,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,生成物品,give weapon_m4a1_silencer,生成一把M4A1-S,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,生成物品,give weapon_awp,生成一把AWP,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,生成物品,give weapon_ssg08,生成一把SSG 08,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,生成物品,give weapon_deagle,生成一把沙漠之鹰,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,生成物品,give weapon_usp_silencer,生成一把USP-S,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,生成物品,give weapon_glock,生成一把Glock-18,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,生成物品,give weapon_knife,生成一把刀,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,生成物品,give item_c4,生成一把C4,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,生成物品,give item_assaultsuit,生成一把防弹衣和头盔,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+作弊类,生成物品,give item_defuser,生成一把拆弹器,仅本地/练习服，先设 sv_cheats 1,需要sv_cheats,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,播放与录制,demoui,打开回放控制面板,播放或录制 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,播放与录制,demo_pause,暂停 Demo 回放,播放或录制 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,播放与录制,demo_resume,继续 Demo 回放,播放或录制 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,播放与录制,demo_togglepause,暂停或继续 Demo 回放,播放或录制 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,播放与录制,demo_info,显示当前 Demo 信息,播放或录制 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,播放与录制,demo_step_tick 1,向前播放 1 个 tick 后暂停,播放或录制 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,播放与录制,demo_gototick 128,跳转到第 128 个 tick,播放或录制 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,播放与录制,demo_gototick -128 relative,回退 128 个 tick,播放或录制 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,播放与录制,demo_gototick 20min,跳转到 Demo 第 20 分钟,播放或录制 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,播放与录制,demo_timescale 0.1,将 Demo 设置为十分之一速度,播放或录制 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,播放与录制,demo_timescale 0.25,将 Demo 设置为四分之一速度,播放或录制 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,播放与录制,demo_timescale 0.5,将 Demo 设置为半速,播放或录制 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,播放与录制,demo_timescale 1,恢复 Demo 正常速度,播放或录制 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,播放与录制,demo_timescale 2,将 Demo 设置为二倍速度,播放或录制 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,播放与录制,demo_timescale 4,将 Demo 设置为四倍速度,播放或录制 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,播放与录制,demo_pause_at_end 1,播放到结尾时暂停,播放或录制 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,播放与录制,demo_ui_mode 2,显示完整回放界面,播放或录制 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,播放与录制,demo_ui_mode 0,隐藏回放界面,播放或录制 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,播放与录制,stop,停止当前 Demo 播放或录制,播放或录制 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,播放与录制,listdemo,列出 Demo 文件信息,播放或录制 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,播放与录制,demo_flush 1,每次网络更新时刷新 Demo 文件,播放或录制 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,播放与录制,tv_stoprecord,停止 GOTV 录像,播放或录制 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,观战与画面,spec_show_xray 1,开启观战 X 光,观战或播放 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,观战与画面,spec_show_xray 0,关闭观战 X 光,观战或播放 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,观战与画面,spec_mode 2,切换第一人称观战,观战或播放 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,观战与画面,spec_mode 5,切换自由视角观战,观战或播放 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,观战与画面,spec_mode 6,切换漫游视角观战,观战或播放 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,观战与画面,spec_autodirector 1,开启自动导播,观战或播放 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,观战与画面,spec_autodirector 0,关闭自动导播,观战或播放 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,观战与画面,spec_replay_enable 1,开启击杀回放,观战或播放 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,观战与画面,spec_replay_enable 0,关闭击杀回放,观战或播放 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,观战与画面,tv_nochat 1,屏蔽 GOTV 观战者聊天,观战或播放 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,观战与画面,tv_nochat 0,显示 GOTV 观战者聊天,观战或播放 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+Demo类,观战与画面,tv_listen_voice_indices -1,收听 Demo 内所有语音槽位,观战或播放 Demo 时,中风险,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,cl_showfps 0,关闭帧率显示,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,cl_showfps 1,只显示帧率数字,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,cl_showfps 2,显示帧率和帧时间图,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,cl_showpos 1,显示坐标、视角和速度,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,cl_showpos 0,关闭坐标、视角和速度显示,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,cl_showloadout 1,始终显示装备栏,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,cl_showloadout 0,只在购买阶段显示装备栏,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,cl_drawhud 1,显示完整 HUD,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,cl_drawhud 0,隐藏 HUD,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,cl_draw_only_deathnotices 1,只显示击杀提示,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,cl_draw_only_deathnotices 0,恢复完整 HUD,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,cl_drawhud_force_deathnotices 1,隐藏 HUD 时仍显示击杀提示,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,cl_drawhud_force_radar 1,隐藏 HUD 时仍显示雷达,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,cl_drawhud_force_teamid_overhead 1,隐藏 HUD 时仍显示队友标识,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,hud_fastswitch 1,开启数字键快速切枪,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,hud_fastswitch 0,关闭数字键快速切枪,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,hud_scaling 0.85,缩小 HUD 整体尺寸,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,hud_scaling 1,恢复 HUD 默认尺寸,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,hud_showtargetid 1,显示目标名称和血量,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,hud_showtargetid 0,隐藏目标名称和血量,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,cl_teamid_overhead_mode 0,关闭队友头顶标识,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,cl_teamid_overhead_mode 1,只显示队友头顶标记,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,cl_teamid_overhead_mode 2,显示队友头顶标记和名字,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,cl_teamid_overhead_mode 3,显示队友头顶标记、名字和装备,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,cl_teammate_colors_show 1,显示队友专属颜色,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,cl_teammate_colors_show 2,按阵营颜色显示队友,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,cl_deathnotices_show_numbers 1,在击杀提示中显示编号,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,cl_deathnotices_show_numbers 0,关闭击杀提示编号,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,HUD,cl_show_clan_in_death_notice 1,在击杀提示中显示战队名,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,雷达,cl_radar_scale 0.25,设置最远雷达视野,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,雷达,cl_radar_scale 0.4,设置较远雷达视野,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,雷达,cl_radar_scale 0.7,设置中等雷达缩放,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,雷达,cl_radar_scale 1,设置最近雷达视野,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,雷达,cl_radar_always_centered 1,雷达始终以玩家为中心,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,雷达,cl_radar_always_centered 0,雷达固定显示整张地图,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,雷达,cl_radar_rotate 1,雷达随视角旋转,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,雷达,cl_radar_rotate 0,雷达固定朝北,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,雷达,cl_radar_square_with_scoreboard 1,打开计分板时雷达变全图,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,雷达,cl_radar_square_with_scoreboard 0,打开计分板时保持雷达缩放,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,雷达,cl_radar_icon_scale_min 0.6,设置雷达队友图标最小缩放,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,雷达,cl_radar_show_all_players_when_spectating 1,观战时雷达显示所有玩家,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,雷达,cl_radar_scale_dynamic 1,启用动态雷达缩放,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,雷达,cl_radar_scale_dynamic 0,关闭动态雷达缩放,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,准星,cl_crosshairstyle 2,设置动态经典准星,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,准星,cl_crosshairstyle 4,设置静态经典准星,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,准星,cl_crosshair_gap 2,设置准星线条间隙,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,准星,cl_crosshair_length 1,设置准星线条长度,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,准星,cl_crosshair_thickness 1,设置准星线条粗细,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,准星,cl_crosshair_t 1,切换为 T 型准星,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,准星,cl_crosshair_t 0,恢复完整十字准星,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,准星,cl_crosshairdot 1,开启准星中心点,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,准星,cl_crosshairdot 0,关闭准星中心点,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,准星,cl_crosshair_drawoutline 1,开启准星描边,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,准星,cl_crosshair_drawoutline 0,关闭准星描边,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,准星,cl_crosshaircolor_r 255,设置自定义准星红色分量,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,准星,cl_crosshaircolor_g 0,设置自定义准星绿色分量,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,准星,cl_crosshaircolor_b 0,设置自定义准星蓝色分量,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,准星,cl_crosshaircolor_a 255,设置准星不透明度为最大,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,准星,cl_crosshair_recoil 1,开启准星跟随后坐力,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,准星,cl_crosshair_recoil 0,关闭准星跟随后坐力,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,准星,cl_crosshair_sniper_width 2,加宽狙击镜准星,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,准星,cl_crosshair_dynamic_splitdist 7,设置动态准星分裂距离,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,准星,cl_crosshair_friendly_warning 1,开启准星友军警告,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,持枪视角,viewmodel_fov 54,设置较小的持枪视角,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,持枪视角,viewmodel_fov 60,设置经典持枪视角,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,持枪视角,viewmodel_fov 68,设置较大的持枪视角,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,持枪视角,viewmodel_offset_x -2,将武器模型向左偏移,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,持枪视角,viewmodel_offset_y 2,将武器模型向前偏移,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,持枪视角,viewmodel_offset_z -2,降低武器模型位置,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,持枪视角,viewmodel_presetpos 1,使用桌面默认持枪位置,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,持枪视角,viewmodel_presetpos 2,使用经典持枪位置,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,持枪视角,viewmodel_presetpos 3,使用 CS 1.6 风格持枪位置,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+显示类,视角与观战,firstperson,切换到第一人称视角,任意时刻,中风险,是,CS2游戏内cvarlist+ConsoleHub
+显示类,视角与观战,thirdperson,切换到第三人称视角,任意时刻,中风险,是,CS2游戏内cvarlist+ConsoleHub
+显示类,视角与观战,default_fov 90,恢复默认视野,任意时刻,中风险,是,CS2游戏内cvarlist+ConsoleHub
+显示类,视角与观战,fov_cs_debug 160,设置调试视野为 160,任意时刻,中风险,是,CS2游戏内cvarlist+ConsoleHub
+显示类,视角与观战,cl_show_observer_crosshair 1,观战时显示被观战者准星,任意时刻,中风险,是,CS2游戏内cvarlist+ConsoleHub
+显示类,视角与观战,cl_show_observer_crosshair 0,观战时隐藏被观战者准星,任意时刻,中风险,是,CS2游戏内cvarlist+ConsoleHub
+显示类,视角与观战,sv_specnoclip 1,开启观战自由视角穿墙,任意时刻,中风险,是,CS2游戏内cvarlist+ConsoleHub
+显示类,视角与观战,sv_specnoclip 0,关闭观战自由视角穿墙,任意时刻,中风险,是,CS2游戏内cvarlist+ConsoleHub
+显示类,视角与观战,sv_specspeed 1200,恢复观战自由视角默认速度,任意时刻,中风险,是,CS2游戏内cvarlist+ConsoleHub
+显示类,视角与观战,sv_specspeed 2400,提高观战自由视角移动速度,任意时刻,中风险,是,CS2游戏内cvarlist+ConsoleHub
+显示类,视角与观战,spec_freeze_time 0,缩短回合结束观战冻结时间,任意时刻,中风险,是,CS2游戏内cvarlist+ConsoleHub
+显示类,视角与观战,spec_freeze_time 2,恢复观战冻结时间,任意时刻,中风险,是,CS2游戏内cvarlist+ConsoleHub
+音频类,音量与语音,volume 0.05,将主音量设为很低,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+音频类,音量与语音,volume 0.1,将主音量设为 10%,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+音频类,音量与语音,volume 0.2,将主音量设为 20%,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+音频类,音量与语音,volume 0.5,将主音量设为 50%,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+音频类,音量与语音,volume 1,将主音量设为 100%,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+音频类,音量与语音,snd_musicvolume 0,关闭音乐,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+音频类,音量与语音,snd_musicvolume 0.1,将音乐音量设为 10%,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+音频类,音量与语音,snd_voipvolume 0,静音队友语音,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+音频类,音量与语音,snd_voipvolume 0.5,将队友语音设为 50%,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+音频类,音量与语音,snd_voipvolume 1,将队友语音设为 100%,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+音频类,音量与语音,voice_modenable 1,开启游戏内麦克风,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+音频类,音量与语音,voice_modenable 0,关闭游戏内麦克风,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+音频类,音量与语音,voice_loopback 1,回放自己的麦克风,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+音频类,音量与语音,voice_loopback 0,关闭麦克风回放,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+音频类,音量与语音,snd_mute_losefocus 1,失焦时静音,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+音频类,音量与语音,snd_mute_losefocus 0,失焦时继续播放声音,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+音频类,音量与语音,snd_steamaudio_enable_perspective_correction 1,开启空间 HRTF 校正,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+音频类,音量与语音,snd_steamaudio_enable_perspective_correction 0,关闭空间 HRTF 校正,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+音频类,音量与语音,snd_autodetect_latency 1,开启音频延迟自动检测,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+音频类,音量与语音,snd_autodetect_latency 0,关闭音频延迟自动检测,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+网络与性能,帧率与网络,fps_max 0,不限制游戏帧率,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+网络与性能,帧率与网络,fps_max 120,将游戏帧率限制为 120,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+网络与性能,帧率与网络,fps_max 144,将游戏帧率限制为 144,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+网络与性能,帧率与网络,fps_max 240,将游戏帧率限制为 240,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+网络与性能,帧率与网络,fps_max 400,将游戏帧率限制为 400,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+网络与性能,帧率与网络,rate 786432,设置较高网络带宽,任意时刻,中风险,是,CS2游戏内cvarlist+ConsoleHub
+网络与性能,帧率与网络,cl_interp_ratio 1,使用较低插值比例,任意时刻,中风险,是,CS2游戏内cvarlist+ConsoleHub
+网络与性能,帧率与网络,cl_interp_ratio 2,使用更平滑的插值比例,任意时刻,中风险,是,CS2游戏内cvarlist+ConsoleHub
+网络与性能,帧率与网络,mm_dedicated_search_maxping 50,匹配只搜索 50ms 以下服务器,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+网络与性能,帧率与网络,mm_dedicated_search_maxping 80,匹配只搜索 80ms 以下服务器,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+网络与性能,帧率与网络,mm_dedicated_search_maxping 120,匹配只搜索 120ms 以下服务器,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+网络与性能,帧率与网络,engine_no_focus_sleep 0,游戏失焦时不休眠,任意时刻,中风险,是,CS2游戏内cvarlist+ConsoleHub
+网络与性能,帧率与网络,net_status,输出当前网络状态,任意时刻,中风险,是,CS2游戏内cvarlist+ConsoleHub
+网络与性能,帧率与网络,net_connections_stats,输出详细网络连接统计,任意时刻,中风险,是,CS2游戏内cvarlist+ConsoleHub
+通讯类,聊天与无线电,say .nobots,在聊天框请求删除所有机器人,对局中,常规,是,CS2常用绑定（人工复核）
+通讯类,聊天与无线电,say .noflash,在聊天框请求关闭闪光,对局中,常规,是,CS2常用绑定（人工复核）
+通讯类,聊天与无线电,say .prac,在聊天框发送练习模式提示,对局中,常规,是,CS2常用绑定（人工复核）
+通讯类,聊天与无线电,say_team .drop,只向队友发送发刀提示,对局中,常规,是,CS2常用绑定（人工复核）
+通讯类,聊天与无线电,say_team .nobots,只向队友请求删除机器人,对局中,常规,是,CS2常用绑定（人工复核）
+通讯类,聊天与无线电,radio,打开无线电菜单,对局中,常规,是,CS2常用绑定（人工复核）
+通讯类,聊天与无线电,radio1,打开第一组无线电菜单,对局中,常规,是,CS2常用绑定（人工复核）
+通讯类,聊天与无线电,radio2,打开第二组无线电菜单,对局中,常规,是,CS2常用绑定（人工复核）
+通讯类,聊天与无线电,radio3,打开第三组无线电菜单,对局中,常规,是,CS2常用绑定（人工复核）
+其他类,配置与系统,con_enable 1,启用开发者控制台,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+其他类,配置与系统,host_writeconfig,将当前设置写入 config.cfg,任意时刻,中风险,是,CS2游戏内cvarlist+ConsoleHub
+其他类,配置与系统,writekeybindings,保存当前按键绑定,任意时刻,中风险,是,CS2游戏内cvarlist+ConsoleHub
+其他类,配置与系统,echo presets_loaded,在控制台输出提示文字,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+其他类,配置与系统,clear,清空控制台显示,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+其他类,配置与系统,sys_info,输出系统信息,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+其他类,配置与系统,status,显示服务器和玩家状态,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+其他类,配置与系统,disconnect,断开当前服务器,任意时刻,中风险,是,CS2游戏内cvarlist+ConsoleHub
+其他类,配置与系统,quit,退出游戏,任意时刻,高风险,是,CS2游戏内cvarlist+ConsoleHub
+其他类,配置与系统,binddefaults,恢复全部默认按键,任意时刻,高风险,是,CS2游戏内cvarlist+ConsoleHub
+其他类,配置与系统,sensitivity 1,将鼠标灵敏度设为 1.0,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+其他类,配置与系统,zoom_sensitivity_ratio 1,开镜灵敏度与默认灵敏度一致,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+其他类,配置与系统,m_yaw 0.022,恢复鼠标水平转向比例默认值,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+其他类,配置与系统,m_pitch 0.022,恢复鼠标垂直转向比例默认值,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+其他类,配置与系统,sensitivity_y_scale 1,关闭鼠标垂直灵敏度倍率,任意时刻,常规,是,CS2游戏内cvarlist+ConsoleHub
+购买类,组合,buy vesthelm;buy vest;,购买防弹衣和头盔组合,购买阶段,常规,是,项目补充
+购买类,组合,buy flashbang;buy smokegrenade;buy hegrenade;buy molotov;,购买整套投掷物组合,购买阶段,常规,是,项目补充
+购买类,组合,buy rifle0;atk12;,购买步枪第1槽并切枪,待验证并替换atk12,中风险,否,用户参考CSV
+操作类,检视,+lookatweapon;-lookatweapon,切换检视武器动作,任意时刻,常规,是,用户参考CSV
+操作类,组合,buymenu;+use;,打开购买菜单并执行使用,需要按场景确认,中风险,是,用户参考CSV
+跑图类,回合,mp_warmuptime 0,关闭热身等待时间,本地或服务器,中风险,是,用户参考CSV
+作弊类,购买,mp_buytime 99999,设置超长购买时间,本地或练习服,需要sv_cheats,是,用户参考CSV
+作弊类,弹药,ammo_grenade_limit_total 6,设置投掷物携带总上限为6,本地或练习服,中风险,是,用户参考CSV
+作弊类,复活,mp_respawn_on_death_ct 1;mp_respawn_on_death_t 1,双方死亡后自动复活,本地或练习服,需要sv_cheats,是,用户参考CSV
+作弊类,复活,mp_respawn_on_death_ct 0;mp_respawn_on_death_t 0,关闭双方自动复活,本地或练习服,中风险,是,用户参考CSV
+作弊类,时间,host_timescale 10,设置十倍游戏速度,本地或练习服,中风险,是,用户参考CSV
+Demo类,录制,tv_enable 1,开启本地Demo录制能力,进入对局前,中风险,是,用户参考CSV
+Demo类,录制,tv_record demo名,开始录制本地Demo,需先替换demo名,中风险,否,用户参考CSV
+Demo类,播放,playdemo demo名,播放指定Demo文件,需先替换demo名,中风险,否,用户参考CSV
+Demo类,播放,demo_gototick 100,跳转到Demo第100个tick,正在播放Demo,中风险,是,本地指令大全
+Demo类,HUD,toggle cl_drawhud,切换全部HUD显示,观战或Demo,中风险,是,本地指令大全
+Demo类,HUD,toggle cl_draw_only_deathnotices,只保留击杀信息显示,观战或Demo,中风险,是,本地指令大全
+显示类,网络,cq_netgraph 1,显示网络状态,任意时刻,常规,是,用户参考CSV
+显示类,HUD,toggle cl_drawhud 0 1,切换隐藏全部HUD,任意时刻,常规,是,用户参考CSV
+显示类,HUD,cl_drawhud_force_deathnotices -1,隐藏右上角击杀提示,任意时刻,常规,是,用户参考CSV
+显示类,准星,cl_crosshairsize 200,设置准星长度,任意时刻,常规,是,用户参考CSV
+显示类,准星,cl_crosshairthickness 1,设置准星粗细,任意时刻,常规,是,用户参考CSV
+显示类,弹痕,sv_showimpacts_time 4,设置弹痕显示4秒,需要服务器允许,中风险,是,用户参考CSV
+其他类,服务器提示,say_team .prac,向队友发送练习模式提示,社区服务器支持时,中风险,是,用户参考CSV
+其他类,服务器提示,say_team .noflash,向队友发送关闭闪光提示,社区服务器支持时,中风险,是,用户参考CSV
+其他类,服务器提示,say .bot,向全体发送添加BOT提示,社区服务器支持时,中风险,是,用户参考CSV
+其他类,网络,connect 服务器地址,连接指定服务器地址,需替换服务器地址,中风险,否,项目补充
+其他类,配置,exec daoju.cfg,加载daoju.cfg配置,文件必须存在,中风险,是,用户参考CSV
+其他类,鼠标,sensitivity 1.0,设置鼠标灵敏度为1.0,任意时刻,常规,是,本地指令大全

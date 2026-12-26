@@ -1,0 +1,14 @@
+Counter-Strike 2一键绑键工具·CS老墨制作 v1.5.1
+
+主程序：Counter-Strike 2一键绑键工具·CS老墨制作.exe
+大小：183296 字节
+SHA256：05E7B685B056A586371A30E0395ED2308E4B4104FED7C6E308B6A6E8AAEBA78D
+
+指令预设：405 条；建议启用 400 条
+Excel 指令表：405 条，统计合计：405
+Excel SHA256：C1059E2C01EE3A93C438504A687890B8C68F6EBDD1E94B31DDFAE488C77D8363
+功能更新：2026-12-20 循环切换开放、输入提示、步骤说明和右侧面板优化
+
+便携自测：通过 44 项，失败 0 项
+首次启动 settings.ini 中的 CFG 路径为空。
+EXE 未进行数字签名，Windows SmartScreen 可能提示未识别应用。

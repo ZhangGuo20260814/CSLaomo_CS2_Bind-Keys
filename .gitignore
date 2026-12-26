@@ -1,0 +1,11 @@
+# 本机运行数据（不要提交个人 CFG 路径、日志和备份）
+last_action.ini
+使用记录.log
+*.log
+backups/*
+preset_backups/*
+*.tmp
+*.bak
+__pycache__/
+*.pyc
+.vs/
